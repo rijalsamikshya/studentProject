@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Student Management System</h2>
+
+  <div class="form">
+    <input type="text" id="id" placeholder="Student ID">
+    <input type="text" id="name" placeholder="Name">
+    <input type="number" id="marks" placeholder="Marks">
+    <button onclick="addStudent()">Add Student</button>
+  </div>
+
+  <div class="search">
+    <input type="text" id="search" placeholder="Search by name">
+    <button onclick="searchStudent()">Search</button>
+  </div>
+
+  <h3>Students</h3>
+  <table id="studentTable">
+    <tr>
+      <th>ID</th><th>Name</th><th>Marks</th><th>Actions</th>
+    </tr>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

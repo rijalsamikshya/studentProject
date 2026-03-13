@@ -1,0 +1,14 @@
+/* Reuse the advanced CSS from Library project */
+* { box-sizing:border-box; margin:0; padding:0; font-family: 'Segoe UI', sans-serif;}
+body { background:#f5f7fa; padding:40px; display:flex; flex-direction:column; align-items:center;}
+h2 { margin-bottom:20px; color:#333;}
+input { padding:10px; margin:5px; border-radius:6px; border:1px solid #ccc; width:180px; transition:0.3s;}
+input:focus { border-color:#4a90e2; outline:none;}
+button { padding:10px 15px; margin:5px; border-radius:6px; border:none; background:#4a90e2; color:white; font-weight:bold; cursor:pointer; transition:0.3s;}
+button:hover { background:#357abd; transform:scale(1.05);}
+table { border-collapse:collapse; width:100%; max-width:700px; margin-top:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1); border-radius:8px; overflow:hidden;}
+th,td { padding:12px 15px; text-align:left;}
+th { background:#4a90e2; color:white;}
+tr:nth-child(even){background:#f0f4f8;}
+tr:hover{background:#dbe6f1;}
+@media(max-width:600px){input{width:100%;}table{font-size:0.9rem;}}
